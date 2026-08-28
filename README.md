@@ -24,7 +24,7 @@ The data was:
 
 ⸻
 
-🛠️ Tools & Technologies
+Tools & Technologies
 
 * Python – Data loading, cleaning & EDA
 * Pandas – Data manipulation
@@ -37,7 +37,7 @@ The data was:
 
 ⸻
 
-🔄 Project Workflow
+ Project Workflow
 
 1. Data Loading
 
@@ -85,7 +85,7 @@ A concise project presentation was created using Gamma to communicate the analys
 
 ⸻
 
-📈 Dashboard
+ Dashboard
 
 The Power BI dashboard provides an interactive view of the key metrics and insights identified during the analysis.
 
@@ -98,11 +98,9 @@ Key dashboard features:
 * Comparative visualizations
 * Business performance insights
 
-Add your Power BI dashboard screenshot or link here.
 
-⸻
 
-🔍 Key Results
+ Key Results
 
 The analysis helped identify:
 
@@ -115,7 +113,7 @@ The analysis helped identify:
 
 ⸻
 
-📁 Project Structure
+Project Structure
 
 Data-Analytics-Project/
 │
@@ -141,7 +139,7 @@ Data-Analytics-Project/
 
 ⸻
 
-▶️ How to Run
+How to Run
 
 Step 1: Clone the Repository
 
@@ -176,7 +174,7 @@ Open the .pbix file from the dashboard/ folder and refresh the data connection i
 
 ⸻
 
-💡 Skills Demonstrated
+Skills Demonstrated
 
 * Data Cleaning
 * Exploratory Data Analysis
@@ -191,6 +189,6 @@ Open the .pbix file from the dashboard/ folder and refresh the data connection i
 
 ⸻
 
-👩‍💻 Project Objective
+project Objective
 
 The main objective of this project is to demonstrate the ability to collect, clean, analyze, visualize, and communicate data-driven insights using industry-relevant analytics tools
